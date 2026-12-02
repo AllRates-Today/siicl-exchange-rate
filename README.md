@@ -32,11 +32,11 @@ The image is rendered live from the keyless endpoint, so it follows the tax auth
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-11-18 by Servicio de Impuestos Internos (the API currently flags this table as stale) — 1 rate. Updated 2026-11-25.</summary>
+<summary>Table as text: published 2026-12-01 by Servicio de Impuestos Internos — 1 rate. Updated 2026-12-02.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| USD | CLP | reference | 996.68 |
+| USD | CLP | reference | 1034.97 |
 
 </details>
 
