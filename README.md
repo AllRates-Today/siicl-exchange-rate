@@ -32,7 +32,7 @@ The image is rendered live from the keyless endpoint, so it follows the tax auth
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-09 by Servicio de Impuestos Internos — 1 rate. Updated 2026-12-09.</summary>
+<summary>Table as text: published 2026-12-09 by Servicio de Impuestos Internos (the API currently flags this table as stale) — 1 rate. Updated 2026-12-16.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
