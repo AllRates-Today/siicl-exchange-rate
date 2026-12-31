@@ -32,7 +32,7 @@ The image is rendered live, so it follows the tax authority's publications on np
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-24 by Servicio de Impuestos Internos — 1 rate. Updated 2026-12-24.</summary>
+<summary>Table as text: published 2026-12-24 by Servicio de Impuestos Internos (the API currently flags this table as stale) — 1 rate. Updated 2026-12-31.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
